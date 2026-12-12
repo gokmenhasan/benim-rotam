@@ -3814,7 +3814,7 @@ ${trkpts}
 // --- KOTLIN ARKA PLAN GPS ENTEGRASYONU ---
 const bgGeo = window.Capacitor?.Plugins?.BackgroundGeolocation;
 if (bgGeo) {
-    bgGeo.addWatcher({ backgroundMessage: "Rota kaydediliyor...", backgroundTitle: "Benim Rotam", requestPermissions: true, stale: false, distanceFilter: 5 }, (loc, err) => {
+    bgGeo.addWatcher({ backgroundMessage: "Benim Rotam arka planda konumunuzu kaydediyor.", backgroundTitle: "Benim Rotam", requestPermissions: true, stale: false, distanceFilter: 2 }, (loc, err) => {
         if (err || !loc) return;
         const lat = loc.latitude, lng = loc.longitude, spd = loc.speed ? loc.speed * 3.6 : 0;
         const st = document.getElementById('gpsStatus'); if(st){st.innerHTML = '🟢 GPS Aktif'; st.style.color = '#166534';}
