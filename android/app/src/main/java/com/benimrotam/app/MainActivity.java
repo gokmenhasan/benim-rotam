@@ -1,5 +1,5 @@
-cat << 'EOF' > android/app/src/main/java/com/benimrotam/app/MainActivity.java
 package com.benimrotam.app;
+
 import android.os.Bundle;
 import androidx.activity.EdgeToEdge;
 import com.getcapacitor.BridgeActivity;
@@ -13,4 +13,3 @@ public class MainActivity extends BridgeActivity {
         registerPlugin(BackgroundGeolocation.class);
     }
 }
-EOF
