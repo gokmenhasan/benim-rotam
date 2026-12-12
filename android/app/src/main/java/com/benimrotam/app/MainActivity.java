@@ -1,5 +1,5 @@
+cat << 'EOF' > android/app/src/main/java/com/benimrotam/app/MainActivity.java
 package com.benimrotam.app;
-
 import android.os.Bundle;
 import androidx.activity.EdgeToEdge;
 import com.getcapacitor.BridgeActivity;
@@ -10,8 +10,7 @@ public class MainActivity extends BridgeActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
-        
-        // Arka plan GPS eklentisini baslat
         registerPlugin(BackgroundGeolocation.class);
     }
 }
+EOF
