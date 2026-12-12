@@ -10,5 +10,8 @@ public class MainActivity extends BridgeActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
+        // Arka plan GPS eklentisini baslat
+        registerPlugin(com.equimaps.capacitor_background_geolocation.BackgroundGeolocationPlugin.class);
+        EdgeToEdge.enable(this);
     }
 }
